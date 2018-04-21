@@ -36,7 +36,7 @@ public class TestEventHandlers
     }
 
     [EventHandler(EventPriority.High)]
-    public void OnPlayerMessage(PlayerSendMessageEvent evt)
+    public void OnPlayerMessage2(PlayerSendMessageEvent evt)
     {
         ...
     }
