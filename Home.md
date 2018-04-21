@@ -7,7 +7,7 @@ A universal library for Eco Mod developers.
 3. Copy the contents of the 'Mods' folder into the 'Mods' folder of your server.
 
 ## For Developers
-Features:
+
 * [Event-Handling](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Events)
   * [Listening](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Event-Listener)
   * [Calling](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Event-Caller)
