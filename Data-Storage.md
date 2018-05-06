@@ -61,7 +61,7 @@ The `UserStorageCollection` is just one specific usecase of a `StorageCollection
 public IUserStorageCollection SomeUserStorageCollection { get; set; }
 ```
 
-The user storage can be accessed by using the `GetUserStorage(User user)` method. e.g.:
+The user storage can be accessed by using the `GetStorage(User user)` method. e.g.:
 ```c#
-SomeUserStorageCollection.GetUserStorage(someUser).GetString("nickname")
+SomeUserStorageCollection.GetStorage(someUser).GetString("nickname")
 ```
