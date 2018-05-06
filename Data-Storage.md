@@ -31,7 +31,7 @@ Reading values is just as easy. For this, one of the following methods can be us
 | method | purpose | example usage |
 | --- | --- | --- |
 | `string GetString(string key)` | returns the string behind the respective key or `null` | `SomeStorage.GetString("motd")` |
-| `int GetInt(string key)` | returns the int behind the respective key or throws exception | `SomeStorage.GetInt("age")` |
+| `int GetInt(string key)` | returns the int behind the respective key or 0 | `SomeStorage.GetInt("age")` |
 | `object Get(string key)` | returns the Data behind the respective key or `null` | `SomeStorage.Get("pi-as-float")` |
 
 If no entry for the respective key could be found `null` is returned.
