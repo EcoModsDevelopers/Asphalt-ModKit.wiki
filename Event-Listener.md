@@ -1,9 +1,9 @@
 ## Creating an EventHandler
 
-To declare a method as an EventHandler the method need the `[EventHandler()]` attribute. The method must contain the respective event as a parameter and cannot have any other parameters besides that. Valid events are the existing [Asphalt events](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Event-Listener#currently-available-asphalt-events) or other [custom events](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Custom-Events).
+To declare a method as an EventHandler the method need the `[EventHandler]` attribute. The method must contain the respective event as a parameter and cannot have any other parameters besides that. Valid events are the existing [Asphalt events](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Event-Listener#currently-available-asphalt-events) or other [custom events](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Custom-Events).
 Example method:
 ```c#
-[EventHandler()]
+[EventHandler]
 public void OnPlayerMessage(PlayerSendMessageEvent evt)
 {
     ...
