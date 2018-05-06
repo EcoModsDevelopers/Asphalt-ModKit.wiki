@@ -53,7 +53,7 @@ SomeStorageCollection.GetStorage("shovel").GetInt("durability")
 
 #### User Storage Collection
 
-The `UserStorageCollection` is just one specific usecase of a `StorageCollection` we decided to include with Asphalt. It's used to store data regarding Users. It's defined as followes:
+The `UserStorageCollection` is just one specific usecase of a `StorageCollection` we decided to include with Asphalt. It's used to store data regarding Users. It's defined as follows:
 
 ```c#
 [Inject]
