@@ -10,7 +10,7 @@ public IStorage SomeStorage { get; set; }
 ```
 The `[Inject]`-attribute is needed in order for Asphalt to perform the Dependency-Injection later on.
 
-The `[StorageLocation(string)]`-attribute defines where to save the storage. This could either be a file name e.g. `"file.json"` or a path e.g. `"some_directory/file.json"`. This is based on the respective folder of the mod: `Mods/<your_mod>/<the_location_you_defined>`.
+The `[StorageLocation(string)]`-attribute defines where to save the storage. This could either be a file name e.g. `"file"` or a path e.g. `"some_directory/file"`. This is based on the respective folder of the mod: `Mods/<your_mod>/<the_location_you_defined>`.
 
 Thats about everything you have to do to initialize your storage. Everything else is done by Asphalt.
 
