@@ -5,7 +5,7 @@ Storage is generally defined here as any form of data storage. Even if currently
 A basic storage file is very easy to define. We need a field or property of the type `IStorage`, to which we assign the necessary attributes.
 ```c#
 [Inject]
-[StorageLocation("file_name.json")]
+[StorageLocation("file_name_without_extension")]
 public IStorage SomeStorage { get; set; }
 ```
 The `[Inject]`-attribute is needed in order for Asphalt to perform the Dependency-Injection later on.
