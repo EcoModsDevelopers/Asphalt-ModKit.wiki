@@ -1,16 +1,13 @@
 In order to create an Asphalt plugin you have to create a plugin class.
 
 First, the class needs to implement `IModKitPlugin`.
+Next we need to implement the methods required by the `IModKitPlugin`. 
+To make the just created `ModKitPlugin` an asphalt plugin we add the `[AsphaltPlugin]` attribute to the class.
+
+This may look like follows:
 
 ```c#
-public class SomeAsphaltPlugin : IModKitPlugin
-{
-}
-```
-
-Next we need to implement the methods required by the `IModKitPlugin`. This may look like follows:
-
-```c#
+[AsphaltPlugin]
 public class SomeAsphaltPlugin : IModKitPlugin
 {
     //defines the name of the plugin
@@ -25,15 +22,6 @@ public class SomeAsphaltPlugin : IModKitPlugin
         return $"[v.1.0.0] Running...";
     }
 }
-```
-To make the just created `ModKitPlugin` an asphalt plugin we add the `[AsphaltPlugin]` attribute to the class.
-
-```c#
-[AsphaltPlugin]
-public class SomeAsphaltPlugin : IModKitPlugin
-{
-...
-```
 
 ## Initialization Phases
 
