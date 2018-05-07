@@ -36,7 +36,7 @@ public void OnPreEnable()
 }
 ```
 
-Compatibility checks can be performed here, e.g. to check if all dependencys are loaded.
+If you need something to do before other plugins.
 
 ### OnEnable
 
@@ -58,4 +58,4 @@ public void OnPostEnable()
 }
 ```
 
-Use this method if you need something performed after the whole initialization process.
+Use this method if you need something performed after other plugins are initialized.
