@@ -2,8 +2,7 @@ Storage is generally defined here as any form of data storage. Even if currently
 
 ## Basic Storage
 
-To use this feature you must add the Asphalt Plugin Attribute to you class. Please check:
-https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Asphalt-Plugin
+To use this feature you must add the Asphalt Plugin Attribute to you class. Please check: [Asphalt Plugin](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Asphalt-Plugin)
 
 A basic storage file is very easy to define. We need a field or property of the type `IStorage`, to which we assign the necessary attributes.
 ```c#
