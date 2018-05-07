@@ -6,6 +6,6 @@
 * File Management
     * [Data Storage](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Data-Storage)
     * [Config Files (storage with default values)](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Config-Files-(storage-with-default-values))
-    * _Permissions_
+* _Permissions_
 * Command-Service
     * _Confirmable Commands_
