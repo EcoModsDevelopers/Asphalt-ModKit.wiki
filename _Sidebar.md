@@ -3,7 +3,7 @@
   * _Calling_
   * _Cancelling_
   * _Custom-Events_
-* File Management
+* Storage Management
     * [Data Storage](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Data-Storage)
     * [Config Files (storage with default values)](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Config-Files-(storage-with-default-values))
 * [Permissions](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Permission-Service)
