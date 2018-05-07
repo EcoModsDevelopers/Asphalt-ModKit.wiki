@@ -26,7 +26,7 @@ public class SomeAsphaltPlugin : IModKitPlugin
 
 ## Initialization Phases
 
-Asphalt also introduces different initialization phases, which allow different checks and initializations to be performed.
+Asphalt also introduces different initialization phases, which allow different checks and initializations to be performed. Just add the respective method to your AsphaltPlugin.
 
 ### OnPreEnable
 
