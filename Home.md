@@ -8,4 +8,4 @@ A universal library for Eco Mod developers.
 
 ## For Developers
 
-Check out the features of Asphalt on the right table of contents
+Check out the features of Asphalt on the right-hand table of contents
