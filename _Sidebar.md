@@ -1,3 +1,4 @@
+* [Asphalt Plugin](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Asphalt-Plugin)
 * [Event-Handling](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Events)
   * [Listening](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Event-Listener)
   * _Calling_
