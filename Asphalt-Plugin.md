@@ -22,6 +22,7 @@ public class SomeAsphaltPlugin : IModKitPlugin
         return $"[v.1.0.0] Running...";
     }
 }
+```
 
 ## Initialization Phases
 
