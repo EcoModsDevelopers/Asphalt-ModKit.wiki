@@ -4,11 +4,11 @@ Storage is generally defined here as any form of data storage. Even if currently
 
 To use this feature you must add the Asphalt Plugin Attribute to you class. Please check: [Asphalt Plugin](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Asphalt-Plugin)
 
-A basic storage file is very easy to define. We need a field or property of the type `IStorage`, to which we assign the necessary attributes.
+A basic storage file is very easy to define. We need a static field or property of the type `IStorage`, to which we assign the necessary attributes.
 ```c#
 [Inject]
 [StorageLocation("file_name_without_extension")]
-public IStorage SomeStorage { get; set; }
+public static IStorage SomeStorage { get; set; }
 ```
 The `[Inject]`-attribute is needed in order for Asphalt to perform the Dependency-Injection later on.
 
@@ -42,11 +42,11 @@ If no entry for the respective key could be found `null` is returned.
 
 If not only individual data is stored, but entire data sets, then there are use cases in which you want to write each entry of this data set into a separate file and not together into one large file. In case several related files are to be used as data storage, Asphalt has the so-called `StorageCollections`.
 
-These Storage Collections are just as simple to define as a single storage file. The Type of the Field/Property is now not an `IStorage`, it is an `IStorageCollection`. The `[StorageLocation(...)]`-attribute does not specify an individual file name, but the folder in which the different files are stored.
+These Storage Collections are just as simple to define as a single storage file. The Type of the static Field/Property is now not an `IStorage`, it is an `IStorageCollection`. The `[StorageLocation(...)]`-attribute does not specify an individual file name, but the folder in which the different files are stored.
 ```c#
 [Inject]
 [StorageLocation("some_directory")]
-public IStorageCollection SomeStorageCollection { get; set; }
+public static IStorageCollection SomeStorageCollection { get; set; }
 ```
 The individual storages can now simply be called using the `GetStorage(string fileName)` method and used like a normal storage. e.g.:
 ```c#
@@ -60,7 +60,7 @@ The `UserStorageCollection` is just one specific usecase of a `StorageCollection
 ```c#
 [Inject]
 [StorageLocation("some_directory")]
-public IUserStorageCollection SomeUserStorageCollection { get; set; }
+public static IUserStorageCollection SomeUserStorageCollection { get; set; }
 ```
 
 The user storage can be accessed by using the `GetStorage(User user)` method. e.g.:
