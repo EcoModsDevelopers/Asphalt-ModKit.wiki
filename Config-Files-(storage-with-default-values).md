@@ -8,9 +8,9 @@ Every time the mod is started, the system checks whether the storage already exi
 
 On the other hand, the keys in the storage are compared with the `KeyDefaultValues` defined in the code. If one of the defined keys is missing, it is then added to the storage with its corresponding default value. If there is a key in storage that does not exist in the default values, it is removed from storage. This ensures that even with a newer version of Mod, in which the required default values have changed, the config created in the previous version can still be used in the most cases.
 
-These `KeyDefaultValues` are defined in a method as follows:
+These `KeyDefaultValues` are defined in a static method as follows:
 ```c#
-public KeyDefaultValue[] GetConfigValues()
+public static KeyDefaultValue[] GetConfigValues()
 {
     return new KeyDefaultValue[]
     {
@@ -31,7 +31,7 @@ Creating a storage with default values does not differ much from creating a norm
 [Inject]
 [StorageLocation("config")]
 [DefaultStorage(nameof(GetConfigValues))]
-public IStorage Config { get; set; }
+public static IStorage Config { get; set; }
 ```
 The only difference is the `[DefaultStorage(...)]`-attribute. The parameters of this attribute now contain the name of the previously created method with the `KeyDefaultValues`. In the example `GetConfigValues` is used.
 
@@ -45,7 +45,7 @@ The applications for other storage types, such as the [storage collection](https
 [Inject]
 [StorageLocation("player_settings")]
 [DefaultStorage(nameof(GetPlayerSettingsValues))]
-public IUserStorageCollection PlayerSettings { get; set; }
+public static IUserStorageCollection PlayerSettings { get; set; }
 ```
 
 The big difference with storage collections is that the default values are mirrored into an added `_default.json` file. If the value is now read out and a value other than the default value was previously assigned for the storage, this value is returned. If the value for the selected storage was not previously changed, then simply the value defined in the `_default.json` is returned.
