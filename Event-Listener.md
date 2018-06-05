@@ -55,6 +55,8 @@ EventManager.UnregisterListener(somePreviouslyRegisteredClass);
 ```
 
 ## Currently available Asphalt events
+* InventoryChangeSelectedSlotEvent
+* InventoryMoveItemEvent
 * PlayerBuyEvent
 * PlayerClaimPropertyEvent
 * PlayerCompleteContractEvent
@@ -78,6 +80,7 @@ EventManager.UnregisterListener(somePreviouslyRegisteredClass);
 * PlayerUnlearnSkillEvent
 * PlayerVoteEvent
 * WorldPolluteEvent
+* WorldObjectDestroyedEvent
 * WorldObjectEnabledChangedEvent
 * WorldObjectNameChangedEvent
 * WorldObjectOperatingChangedEvent
