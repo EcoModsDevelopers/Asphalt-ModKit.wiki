@@ -79,6 +79,7 @@ EventManager.UnregisterListener(somePreviouslyRegisteredClass);
 * PlayerTeleportEvent
 * PlayerUnlearnSkillEvent
 * PlayerVoteEvent
+* RpcInvokeEvent
 * WorldPolluteEvent
 * WorldObjectDestroyedEvent
 * WorldObjectEnabledChangedEvent
