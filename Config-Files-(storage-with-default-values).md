@@ -33,7 +33,7 @@ Creating a storage with default values does not differ much from creating a norm
 [DefaultValues(nameof(GetConfigValues))]
 public static IStorage Config { get; set; }
 ```
-The only difference is the `[DefaultStorage(...)]`-attribute. The parameters of this attribute now contain the name of the previously created method with the `KeyDefaultValues`. In the example `GetConfigValues` is used.
+The only difference is the `[DefaultValues(...)]`-attribute. The parameters of this attribute now contain the name of the previously created method with the `KeyDefaultValues`. In the example `GetConfigValues` is used.
 
 That's about it. Asphalt takes care of everything else in the process. As with any other storage, the values can also be read and set (see [Data Storage](https://github.com/EcoModsDevelopers/Asphalt-ModKit/wiki/Data-Storage#storing-values)). It is important to ensure that only values defined in the default value method are used.
 
