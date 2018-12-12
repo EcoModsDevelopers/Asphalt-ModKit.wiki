@@ -44,7 +44,7 @@ The applications for other storage types, such as the [storage collection](https
 ```c#
 [Inject]
 [StorageLocation("player_settings")]
-[DefaultStorage(nameof(GetPlayerSettingsValues))]
+[DefaultValues(nameof(GetPlayerSettingsValues))]
 public static IUserStorageCollection PlayerSettings { get; set; }
 ```
 
