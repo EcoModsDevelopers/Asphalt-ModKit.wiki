@@ -30,7 +30,7 @@ Creating a storage with default values does not differ much from creating a norm
 ```c#
 [Inject]
 [StorageLocation("config")]
-[DefaultStorage(nameof(GetConfigValues))]
+[DefaultValues(nameof(GetConfigValues))]
 public static IStorage Config { get; set; }
 ```
 The only difference is the `[DefaultStorage(...)]`-attribute. The parameters of this attribute now contain the name of the previously created method with the `KeyDefaultValues`. In the example `GetConfigValues` is used.
