@@ -70,7 +70,7 @@ public static void OnInjected()
 {
 }
 ```
-Called directly after the configs etc are injected - This is the earliest initialization phases which you should use.
+Called directly after the configs etc are injected - This is the earliest initialization phase which you should use.
 (Somilar to a static constructor in your own plugin, but garanteed that Asphalt is initialized)
 
 
