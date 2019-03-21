@@ -59,3 +59,27 @@ public void OnPostEnable()
 ```
 
 Use this method if you need something performed after other plugins are initialized.
+
+
+Asphalt also provides some special initialization phases - use if you know what you are doing
+
+```c#
+public static void OnInjected()
+{
+}
+```
+Called directly after the configs etc are injected - This is the earliest initialization phases which you should use.
+(Somilar to a static constructor in your own plugin, but garanteed that Asphalt is initialized)
+
+
+
+```c#
+public static void OnRecipesInitialized()
+{
+}
+```
+If you want to remove Recipes with the RecipeRemover class, you have to do in during this special initialization phase.
+
+
+
+
