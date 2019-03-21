@@ -66,13 +66,19 @@ Use this method if you need something performed after other plugins are initiali
 Asphalt also provides some special initialization phases - use if you know what you are doing
 
 ```c#
-public static void OnInjected()
+public static void OnPreInject()
 {
 }
 ```
-Called directly after the configs etc are injected - This is the earliest initialization phase which you should use.
+Called directly before the configs etc are injected - This is the earliest initialization phase which you should use.
 (Somilar to a static constructor in your own plugin, but guaranteed that Asphalt is initialized)
 
+```c#
+public static void OnInject()
+{
+}
+```
+Called after injection
 
 
 ```c#
