@@ -61,6 +61,8 @@ public void OnPostEnable()
 Use this method if you need something performed after other plugins are initialized.
 
 
+## Additional special initialization phases
+
 Asphalt also provides some special initialization phases - use if you know what you are doing
 
 ```c#
